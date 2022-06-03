@@ -57,8 +57,7 @@ objeto.respuestas()
 objeto.pantalla()
 ```
 # Bibliografía
-### Weisfeld, M. (2008). The object-oriented thought process. Pearson 
-Education.
+### Weisfeld, M. (2008). The object-oriented thought process. Pearson Education.
 ### Mundo, H. (1994). Programación orientada a objetos.
 ### Álvarez, M. A. (2001). Qué es la programacion orientada a objetos. Desarrolloweb. https://desarrolloweb. com/articulos/499. php (acceso: 03 de junio de 2022).
 ### Gallardo López, D., & Pomares Puig, C. (2008). Programación orientada a objetos. Lenguajes y Paradigmas de Programación.
